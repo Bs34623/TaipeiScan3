@@ -5,15 +5,15 @@ plugins {
 }
 
 android {
-    namespace 'com.taipeiscan3'
+    namespace 'com.taipeiscan.app'
     compileSdk 35
 
     defaultConfig {
-        applicationId 'com.taipeiscan3'
+        applicationId 'com.taipeiscan.app'
         minSdk 23
         targetSdk 28
-        versionCode 3
-        versionName '3.0'
+        versionCode 4
+        versionName '3.0.1'
     }
 
     compileOptions {
@@ -28,7 +28,6 @@ android {
     buildTypes {
         release {
             minifyEnabled false
-            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
         debug {
             minifyEnabled false
