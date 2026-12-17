@@ -9,7 +9,7 @@
         android:usesCleartextTraffic="false">
 
         <activity
-            android:name=".MainActivity"
+            android:name="com.taipeiscan.app.MainActivity"
             android:screenOrientation="portrait"
             android:exported="true">
 
@@ -19,5 +19,6 @@
             </intent-filter>
 
         </activity>
+
     </application>
 </manifest>
